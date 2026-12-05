@@ -50,19 +50,4 @@
 
 # 📊 Github Stats
 
-<div align="center">
-  <a href="https://github.com/abdulkadiryugruk">
-    <img src="https://github-readme-stats-umber-eight-38.vercel.app/api?username=abdulkadiryugruk&show_icons=true&theme=material-palenight&hide_border=true&count_private=true" height="170" alt="stats graph" />
-  </a>
-  <a href="https://github.com/abdulkadiryugruk">
-    <img src="https://github-readme-streak-stats-beryl-omega.vercel.app/?user=abdulkadiryugruk&theme=material-palenight&hide_border=true" height="170" alt="streak graph" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/abdulkadiryugruk">
-    <img src="https://github-readme-stats-umber-eight-38.vercel.app/api/top-langs/?username=abdulkadiryugruk&theme=material-palenight&hide_border=true&layout=compact&langs_count=8" height="170" alt="top langs" />
-  </a>
-</div>
+[![abdulkadiryugruk's GitHub Stats](https://www.githubstats.tech/api/card?username=abdulkadiryugruk&theme=abyss&size=small&show_name=1&show_grade=1&show_stars=0&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=0&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
